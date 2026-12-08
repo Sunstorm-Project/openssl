@@ -8,7 +8,8 @@ build_openssl() {
     local dest="${STAGING}/openssl"
     rm -rf "$dest" "${WORK}/openssl-${VERSION}"
 
-    download "${URL}" "${SOURCES}/openssl-${VERSION}.tar.gz"
+    download "${URL}" "${SOURCES}/openssl-${VERSION}.tar.gz" || return 1
+    verify_sha256 "${SOURCES}/openssl-${VERSION}.tar.gz" "${SHA256}" || return 1
     cd "$WORK" && tar xf "${SOURCES}/openssl-${VERSION}.tar.gz"
     cd "${WORK}/openssl-${VERSION}"
 
