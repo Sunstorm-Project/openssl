@@ -1,0 +1,4 @@
+P SSTlsolc  POSIX compatibility library
+P SSTzlib   Data compression library
+P SSTca     Mozilla public CA trust bundle
+P SSTprngd EGD entropy service for Solaris7 without /dev/random

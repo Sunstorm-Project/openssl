@@ -1,0 +1,14 @@
+# Package traits — openssl
+# Cryptographic library; tight cipher/hash loops, manages its own threads.
+# VIS beneficial for block cipher operations and hashing.
+# Hot crypto paths benefit from code layout optimization.
+workload_profileable=yes
+loop_heavy=yes
+threads_self_managed=yes
+alias_clean=no
+alignment_clean=yes
+strict_fp=no
+mp_candidate=no
+large_locality_sensitive=yes
+vis_beneficial=yes
+expected_outputs=binary,headers,library

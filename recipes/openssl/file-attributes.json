@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "files": {
+    "/opt/sst/etc/ssl/openssl.cnf": {"preserve": true}
+  }
+}
