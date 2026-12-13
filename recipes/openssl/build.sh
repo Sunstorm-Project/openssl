@@ -1,7 +1,7 @@
 PKG_CODE="SSTossl"
-VERSION="3.5.9"
+VERSION="3.5.10"
 URL="https://github.com/openssl/openssl/releases/download/openssl-${VERSION}/openssl-${VERSION}.tar.gz"
-SHA256="603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a"
+SHA256="809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
 
 build_openssl() {
     banner "Building: openssl ${VERSION}"
